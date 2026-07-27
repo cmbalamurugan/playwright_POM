@@ -4,7 +4,7 @@ test('test', async ({ page }) => {
 
   const login = new LoginPage(page);
   await login.gotologinpage();
-  //await login.login('', '!');
+  //await login.login('tomsmith', 'SuperSecretPassword!');
 
   /*await page.locator('body').click();
   await page.goto('http://the-internet.herokuapp.com/login');
